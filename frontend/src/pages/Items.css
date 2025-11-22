@@ -1,0 +1,11 @@
+.item-row {
+  padding: 6px 8px;
+  border-bottom: 1px solid #eee;
+}
+.item-row a {
+  text-decoration: none;
+  color: #333;
+}
+.item-row a:hover {
+  text-decoration: underline;
+}
